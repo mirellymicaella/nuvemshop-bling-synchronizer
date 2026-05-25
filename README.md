@@ -1,0 +1,1 @@
+# nuvemshop-bling-synchronizer
